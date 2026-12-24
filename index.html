@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d17">
+<meta name="description" content="Aldo Barrera — Senior Software Engineer, Technical Lead & Educator.">
+<title>Aldo Barrera | Senior Software Engineer</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="#inicio" aria-label="Aldo Barrera, inicio"><span class="brand-icon">A<span>B</span></span><span class="brand-name">ALDO<span> BARRERA</span></span></a>
+    <nav id="nav" aria-label="Navegación principal">
+      <a href="#inicio" data-i="home">Inicio</a><a href="#expertise" data-i="expertise">Stack</a><a href="#experiencia" data-i="experience">Experiencia</a><a href="#educacion" data-i="education">Educación</a>
+    </nav>
+    <div class="nav-actions"><button id="language" class="lang" aria-label="Switch to English">EN</button><a class="nav-contact" href="#contacto"><span data-i="contact">Contacto</span> ↗</a><button id="menu" class="menu" aria-label="Menú" aria-expanded="false" aria-controls="nav">☰</button></div>
+  </div>
+</header>
+<main>
+<section id="inicio" class="hero shell">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="signal"></span><span data-i="heroTag">INGENIERÍA · LIDERAZGO · DOCENCIA</span></div>
+    <h1>Aldo <span>Barrera</span></h1>
+    <div class="role"><span class="role-line"></span><span>Senior Software Engineer</span></div>
+    <p class="intro" data-i="intro">Construyo experiencias web escalables y lidero equipos que convierten ideas complejas en software sólido. Más de una década creando, enseñando y conectando tecnología con personas.</p>
+    <div class="hero-actions"><a class="primary" href="#experiencia"><span data-i="explore">Explorar trayectoria</span> <span>↘</span></a><a class="secondary" href="mailto:aldo.barrera@jalasoft.com"><span data-i="write">Escríbeme</span> <span>↗</span></a></div>
+  </div>
+  <div class="hero-visual" id="visual" aria-label="Visualización abstracta de una esfera digital animada" role="img">
+    <div class="visual-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <canvas id="sphere"></canvas>
+    <span class="viz-label top">SYS / 001</span><span class="viz-label bottom">NEURAL GEOMETRY</span>
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+  </div>
+  <div class="hero-foot"><span><span class="tiny-dot"></span> <span data-i="focus">Full Stack · Technical Lead</span></span><a href="#expertise" data-i="scroll">Desliza para descubrir ↓</a></div>
+</section>
+<section class="metrics shell" aria-label="Resumen profesional">
+  <div><strong data-count="13">13</strong><b>+</b><span data-i="years">Años en desarrollo</span></div>
+  <div><strong data-count="7">7</strong><b>+</b><span data-i="teaching">Años enseñando</span></div>
+  <div><strong data-count="6">6</strong><b>≈</b><span data-i="websites">Sitios corporativos</span></div>
+  <div><strong data-count="3">3</strong><b>≈</b><span data-i="team">Desarrolladores liderados</span></div>
+</section>
+<section id="expertise" class="section shell">
+  <div class="section-head"><div><div class="kicker">01 / <span data-i="expertise">Stack</span></div><h2 data-i="stackTitle">Tecnología que domino</h2></div><p data-i="stackDesc">De la interfaz a la infraestructura, un repertorio construido en proyectos reales.</p></div>
+  <div class="stack-grid" id="stack-grid"></div>
+</section>
+<section id="experiencia" class="section section-alt">
+ <div class="shell">
+  <div class="section-head"><div><div class="kicker">02 / <span data-i="experience">Experiencia</span></div><h2 data-i="expTitle">Trayectoria profesional</h2></div><p data-i="expDesc">Una línea de tiempo de ingeniería, liderazgo y formación.</p></div>
+  <div class="filters" id="filters" aria-label="Filtrar experiencia"><button data-filter="all" class="active" data-i="all">Todo</button><button data-filter="dev" data-i="development">Desarrollo</button><button data-filter="teach" data-i="teachingLabel">Docencia</button></div>
+  <div class="timeline" id="timeline"></div>
+ </div>
+</section>
+<section id="educacion" class="section shell">
+  <div class="section-head"><div><div class="kicker">03 / <span data-i="education">Educación</span></div><h2 data-i="eduTitle">Formación y certificaciones</h2></div></div>
+  <div id="education-grid" class="education-grid"></div>
+  <div class="language-panel"><h3 data-i="languages">Idiomas</h3><div class="language-list"><span>Español <small data-i="native">Nativo</small></span><span>English <small data-i="englishLevel">Lectura, escucha, escritura y conversación</small></span><span>Português <small data-i="portLevel">Lectura, escucha, escritura y conversación</small></span></div></div>
+</section>
+<section id="contacto" class="contact-section">
+ <div class="shell contact-inner"><div><div class="kicker">04 / <span data-i="contact">Contacto</span></div><h2 data-i="contactTitle">Construyamos algo juntos.</h2><a class="email" href="mailto:aldo.barrera@jalasoft.com">aldo.barrera@jalasoft.com ↗</a></div><a class="primary" href="mailto:aldo.barrera@jalasoft.com"><span data-i="write">Escríbeme</span> ↗</a></div>
+</section>
+</main>
+<footer class="shell footer"><span>© <span id="year">2026</span> Aldo Barrera</span><a href="#inicio" data-i="back">Volver arriba ↑</a></footer>
+</body>
+</html>
